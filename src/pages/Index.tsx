@@ -12,7 +12,7 @@ const Index = () => {
         </p>
 
         <p className="mb-3">
-          I enjoy contrarian, competitive cultures. I was born in Calcutta, grew up in Singapore, and am currently based in Washington DC. I want to sell a company and move to New York. I believe that AI is going to create momentous disruption and am excited to be a part of the wave. Here are{" "}
+          I enjoy contrarian, competitive cultures. I was born in Calcutta, grew up in Singapore, and am currently based in Washington DC. I have WWOOF-ed on a farm in Maine, gotten PADI Open Water certified in Tioman Island, and almost run over in London by a bus. I want to sell a company and am moving to California. I believe that AI is going to create momentous disruption and am excited to be a part of the wave. Here are{" "}
           <a href="https://www.notion.so/reading-list-404b2dcaccb94d79a651adcace3836b8?source=copy_link" target="_blank" rel="noopener noreferrer" className="underline text-black">books</a> I've read and{" "}
           <a href="https://t.me/+I6dL55wWzLRkYWE1" target="_blank" rel="noopener noreferrer" className="underline text-black">things</a> on my mind.
         </p>
